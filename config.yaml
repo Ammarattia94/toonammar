@@ -4,7 +4,8 @@ brand:
   name: "Toon Ammar | Football Stories"
 youtube:
   playlist: "حكاوي عمار"
-# One story a day at 20:00 Cairo, in this order (a story is skipped once posted). The slug is the story, not the
+# One story a day at 20:00 Cairo, in this order (a story is skipped once posted). The PC adds each film here
+# when it has made it (anime-football/toon/autopilot.py, from the "Toon Stories" folder). The slug is the story, not the
 # player: one legend can have many stories (salah-95, salah-...). Each story is fact-checked
 # (SOURCES.md, 2+ sources a claim) before its film is made; a film is "ready" when its release exists here.
 lineup:
@@ -12,16 +13,3 @@ lineup:
   start: 2026-12-13
   legends:
     - {slug: salah-95, name: "Mohamed Salah: the 95th minute"}
-    - {slug: trautmann, name: "Bert Trautmann"}
-    - {slug: yashin, name: "Lev Yashin"}
-    - {slug: socrates, name: "Sócrates"}
-    - {slug: puskas, name: "Ferenc Puskás"}
-    - {slug: drogba, name: "Didier Drogba"}
-    - {slug: baggio, name: "Roberto Baggio"}
-    - {slug: ronaldo, name: "Ronaldo Nazário"}
-    - {slug: eusebio, name: "Eusébio"}
-    - {slug: weah, name: "George Weah"}
-    - {slug: cruyff, name: "Johan Cruyff"}
-    - {slug: maradona, name: "Diego Maradona"}
-    - {slug: zidane, name: "Zinedine Zidane"}
-    - {slug: cafu, name: "Cafu"}
