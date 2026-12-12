@@ -1,9 +1,9 @@
-# Toon Ammar: one fact-checked cartoon football story a day (Instagram @toonammar + YouTube "Toon Ammar" playlist).
+# Toon Ammar: one fact-checked cartoon football story a day (Instagram @toonammar + YouTube «حكاوي عمار» playlist).
 brand:
   handle: "@toonammar"
   name: "Toon Ammar | Football Stories"
 youtube:
-  playlist: "Toon Ammar"
+  playlist: "حكاوي عمار"
 # One legend a day at 20:00 Cairo, in this order (a legend is skipped once posted). Each story is fact-checked
 # (SOURCES.md, 2+ sources a claim) before its film is made; a film is "ready" when its release exists here.
 lineup:
