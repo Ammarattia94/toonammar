@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-13T09:10:16+00:00",
+ "updated": "2026-12-13T13:48:56+00:00",
  "waiting_ok": [
   "trautmann-neck",
-  "maradona-1986",
   "messi-napkin",
   "baggio-1994",
   "zidane-1998",
@@ -32,10 +31,11 @@
  ],
  "approved": [],
  "made": [
-  "salah-nagrig"
+  "salah-nagrig",
+  "maradona-1986"
  ],
  "posted": 1,
  "rejected": 3,
  "problems": [],
- "last_run": "2026-12-13T11:10:13+02:00"
+ "last_run": "2026-12-13T15:36:41+02:00"
 }
