@@ -4,12 +4,12 @@ brand:
   name: "Toon Ammar | Football Stories"
 youtube:
   playlist: "حكاوي عمار"
-# One story a day at 20:00 Cairo, in this order (a story is skipped once posted). The PC adds each film here
+# One story a day at 18:00 Cairo, in this order (a story is skipped once posted). The PC adds each film here
 # when it has made it (anime-football/toon/autopilot.py, from the "Toon Stories" folder). The slug is the story, not the
 # player: one legend can have many stories (salah-95, salah-...). Each story is fact-checked
 # (SOURCES.md, 2+ sources a claim) before its film is made; a film is "ready" when its release exists here.
 lineup:
-  time: "20:00"
+  time: "18:00"
   start: 2026-12-13
   legends:
     - {slug: pele-promise, name: "Pelé: a promise to his father"}
