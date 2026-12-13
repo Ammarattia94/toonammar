@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:03:32+00:00",
+ "updated": "2026-12-13T07:00:07+00:00",
  "waiting_ok": [
   "salah-nagrig",
   "zidane-1998",
@@ -42,23 +42,23 @@
   {
    "slug": "trautmann-neck",
    "stage": "2 - Approved, the PC makes it",
-   "text": "Try 1 of 3 failed (13 Dec 03:00):\ntrautmann-neck has no scenes of its own (stories\\trautmann_neck\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
+   "text": "Try 2 of 3 failed (13 Dec 09:00):\ntrautmann-neck has no scenes of its own (stories\\trautmann_neck\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
   },
   {
    "slug": "maradona-1986",
    "stage": "2 - Approved, the PC makes it",
-   "text": "Try 1 of 3 failed (13 Dec 03:00):\nmaradona-1986 has no scenes of its own (stories\\maradona_1986\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
+   "text": "Try 2 of 3 failed (13 Dec 09:00):\nmaradona-1986 has no scenes of its own (stories\\maradona_1986\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
   },
   {
    "slug": "messi-napkin",
    "stage": "2 - Approved, the PC makes it",
-   "text": "Try 1 of 3 failed (13 Dec 03:02):\nmessi-napkin has no scenes of its own (stories\\messi_napkin\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
+   "text": "Try 2 of 3 failed (13 Dec 09:00):\nmessi-napkin has no scenes of its own (stories\\messi_napkin\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
   },
   {
    "slug": "baggio-1994",
    "stage": "2 - Approved, the PC makes it",
-   "text": "Try 1 of 3 failed (13 Dec 03:03):\nbaggio-1994 has no scenes of its own (stories\\baggio_1994\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
+   "text": "Try 2 of 3 failed (13 Dec 09:00):\nbaggio-1994 has no scenes of its own (stories\\baggio_1994\\film.py): every story must be its own film (see toon/STORY_GUIDE.md, 'Its own film'); the shared shots are not used alone\n"
   }
  ],
- "last_run": "2026-12-13T03:00:05+02:00"
+ "last_run": "2026-12-13T09:00:04+02:00"
 }
