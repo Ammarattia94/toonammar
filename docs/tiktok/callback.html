@@ -5,7 +5,7 @@ const q = new URLSearchParams(location.search);
 const code = q.get("code"), err = q.get("error_description") || q.get("error");
 const out = document.getElementById("out");
 if (code) {
-  out.innerHTML = '<p><b>Done.</b> Copy this code and give it to Claude right away (it works for a few minutes):</p>' +
+  out.innerHTML = '<p><b>TikTok account connected.</b> Copy this code into the Toon Ammar publisher to finish (it works for a few minutes):</p>' +
     '<p><code id="c" style="word-break:break-all;font-size:18px"></code></p><button onclick="navigator.clipboard.writeText(document.getElementById(\'c\').textContent);this.textContent=\'Copied\'">Copy</button>';
   document.getElementById("c").textContent = code;
 } else {
