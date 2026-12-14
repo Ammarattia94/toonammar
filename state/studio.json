@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:28:15+00:00",
+ "updated": "2026-12-14T16:28:24+00:00",
  "waiting_ok": [
   "wiki-c8ba4682fba7",
   "trautmann-neck",
@@ -32,10 +32,9 @@
  ],
  "approved": [],
  "made": [
-  "maradona-1986",
   "salah-nagrig"
  ],
- "posted": 1,
+ "posted": 2,
  "rejected": 3,
  "problems": [
   {
@@ -79,5 +78,5 @@
    "text": "Verified, but the story check fails:\nBoth skill reviews required in direction.json ([Errno 2] No such file or directory: 'D:\\\\Personal\\\\Projects\\\\Social Media\\\\Toons ammar\\\\Toon Stories\\\\1 - Waiting for your OK\\\\messi-napkin\\\\direction.json')\n"
   }
  ],
- "last_run": "2026-12-14T17:47:16+02:00"
+ "last_run": "2026-12-14T18:28:22+02:00"
 }
