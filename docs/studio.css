@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+body{margin:0;background:#081e28;color:#fff1cf;font:16px/1.55 system-ui,sans-serif}
+a{color:#ffbe5c;text-decoration:none;font-weight:650}
+a:hover{text-decoration:underline}
+header,footer,nav,.brand{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+header,footer,main>section:not(.hero){width:min(1180px,92%);margin:auto}
+header{padding:16px 0}
+.brand{gap:12px;margin-right:auto;font:bold 27px Georgia,serif}
+.brand img{border-radius:12px}
+header a,footer a{color:#fff1cf}
+.legal,footer{font-size:14px}
+.legal a{color:#c1d2d5}
+.hero{background:linear-gradient(90deg,#051922fa 0%,#081e28bd 35%,transparent 72%),url(stadium.png) center 48%/cover;display:flex;align-items:center;min-height:clamp(390px,36vw,620px);padding:45px max(4%,(100% - 1180px)/2)}
+h1,h2,h3{font:900 43px/1 Georgia,serif;margin:0;letter-spacing:-.035em}
+.hero h1{font-size:clamp(52px,6.4vw,104px)}
+em{color:#ffc058}
+p{color:#c2d4d8}
+.hero p{max-width:445px;color:white;font-size:18px;margin:20px 0 28px}
+.button,button{background:#ffb64a;color:#11232b;border:0;border-radius:8px;padding:13px 22px;font-weight:750;display:inline-block;cursor:pointer}
+#films,#about{padding:44px 0}
+.films,#about{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.films{margin-top:24px}
+article{background:#102f3b;border-radius:16px;display:grid;grid-template-columns:36% 1fr;overflow:hidden}
+article img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:9/16}
+article div{align-self:center;padding:22px}
+h3{font-size:clamp(26px,2.4vw,37px)}
+article a{display:block;margin-top:10px}
+article>a{margin:0}
+.watch{color:#fff1cf}
+#about,footer{border-top:1px solid #36515c}
+#about{gap:7%}
+#about h2{font-size:30px}
+footer{padding:26px 0}
+footer a:first-child{margin-right:auto}
+.text{width:min(730px,90%);margin:64px auto;min-height:50vh;overflow-wrap:anywhere}
+.text h2{font-size:26px;margin-top:30px}
+.text h1{margin-bottom:20px}
+dialog{padding:0;border:0;border-radius:14px;background:#102f3b;color:white;width:min(420px,92vw)}
+dialog::backdrop{background:#021018ed}
+dialog iframe{display:block;width:100%;height:min(72vh,150vw);border:0}
+dialog div{display:flex;align-items:center;justify-content:space-between;padding:10px}
+@media(max-width:930px){.films{grid-template-columns:1fr}article{grid-template-columns:min(32%,200px) 1fr}.legal{width:100%}header,nav{gap:14px}}
+@media(max-width:560px){.hero{background-position:65% center;background-image:linear-gradient(90deg,#041a22de,#051a2388),url(stadium.png)}.brand{width:100%}.hero p{font-size:16px}#about{grid-template-columns:1fr;gap:20px}article div{padding:14px}article p,article a{font-size:14px}article img{object-fit:contain;background:#061923}h2{font-size:34px}footer{gap:12px}}
