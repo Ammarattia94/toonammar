@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:31:48+00:00",
+ "updated": "2026-12-15T11:32:08+00:00",
  "waiting_ok": [
   "trautmann-neck",
   "messi-napkin",
@@ -7,7 +7,6 @@
   "leicester-5000",
   "denmark-1992",
   "greece-2004",
-  "hakimi-2022",
   "egypt-1990",
   "mane-bambali",
   "modric-refugee",
@@ -28,7 +27,8 @@
  "approved": [
   "baggio-1994",
   "zidane-1998",
-  "solskjaer-1999"
+  "solskjaer-1999",
+  "hakimi-2022"
  ],
  "made": [
   "salah-nagrig",
@@ -38,9 +38,14 @@
  "rejected": 4,
  "problems": [
   {
-   "slug": "hakimi-2022",
+   "slug": "messi-napkin",
    "stage": "1 - Waiting for your OK",
-   "text": "review 2/3: retry pending\n[{\"kind\": \"visual\", \"scene\": 15, \"defect\": \"The goalkeeper reaches a horizontal diving pose by 71.862 seconds and remains suspended while the chip travels toward goal.\", \"fix\": \"Continue the goalkeeper's descent into a grounded landing after the dive"
+   "text": "review 0/3: retry pending\nMissing actual rig and movement reviews: Missing production_reviews in direction.json. See AGENTS.md"
+  },
+  {
+   "slug": "messi-napkin",
+   "stage": "1 - Waiting for your OK",
+   "text": "Verified, but the story check fails:\nBoth skill reviews required in direction.json ([Errno 2] No such file or directory: 'D:\\\\Personal\\\\Projects\\\\Social Media\\\\Toons ammar\\\\Toon Stories\\\\1 - Waiting for your OK\\\\messi-napkin\\\\direction.json')\n"
   },
   {
    "slug": "trautmann-neck",
@@ -48,10 +53,10 @@
    "text": "Verified, but the story check fails:\nBoth skill reviews required in direction.json ([Errno 2] No such file or directory: 'D:\\\\Personal\\\\Projects\\\\Social Media\\\\Toons ammar\\\\Toon Stories\\\\1 - Waiting for your OK\\\\trautmann-neck\\\\direction.json')\n"
   },
   {
-   "slug": "messi-napkin",
-   "stage": "1 - Waiting for your OK",
-   "text": "Verified, but the story check fails:\nBoth skill reviews required in direction.json ([Errno 2] No such file or directory: 'D:\\\\Personal\\\\Projects\\\\Social Media\\\\Toons ammar\\\\Toon Stories\\\\1 - Waiting for your OK\\\\messi-napkin\\\\direction.json')\n"
+   "slug": "hakimi-2022",
+   "stage": "2 - Approved, the PC makes it",
+   "text": "Try 3 of 3 failed (15 Dec 10:05):\nD:\\Personal\\Projects\\Social Media\\Toons ammar\\.venv\\Scripts\\python.exe -m toon.engine hakimi-2022 failed: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"D:\\Personal\\Projects\\Social Media\\Toons ammar\\toon\\engine.py\", line 744, in <module>\n    make(sys.argv[1], [int("
   }
  ],
- "last_run": "2026-12-15T03:00:03+02:00"
+ "last_run": "2026-12-15T09:59:27+02:00"
 }

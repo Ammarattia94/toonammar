@@ -1,13 +1,8 @@
-# Toon Ammar: one fact-checked cartoon football story a day (Instagram @toonammar + YouTube «حكاوي عمار» playlist).
+# One owner-approved cartoon film per Cairo day on Instagram @toonammar and YouTube @ToonsAmmar.
 brand:
   handle: "@toonammar"
   name: "Toon Ammar | Football Stories"
-youtube:
-  playlist: "حكاوي عمار"
-# One story a day at 18:00 Cairo, in this order (a story is skipped once posted). The PC adds each film here
-# when it has made it (anime-football/toon/autopilot.py, from the "Toon Stories" folder). The slug is the story, not the
-# player: one legend can have many stories (salah-95, salah-...). Each story is fact-checked
-# (SOURCES.md, Wikipedia article and section per claim) before its film is made; a film is "ready" when its release exists here.
+# Each slug identifies one story. A stored release alone does not grant permission to publish.
 lineup:
   time: "18:00"
   start: 2026-12-13
