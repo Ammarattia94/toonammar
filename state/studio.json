@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:32:08+00:00",
+ "updated": "2026-12-15T23:02:38+00:00",
  "waiting_ok": [
   "trautmann-neck",
   "messi-napkin",
@@ -8,7 +8,6 @@
   "denmark-1992",
   "greece-2004",
   "egypt-1990",
-  "mane-bambali",
   "modric-refugee",
   "mbappe-bondy",
   "drogba-peace",
@@ -22,19 +21,20 @@
   "milla-1990",
   "iniesta-2010",
   "mahrez-sarcelles",
-  "aguero-9320"
+  "aguero-9320",
+  "cristiano-record"
  ],
  "approved": [
   "baggio-1994",
   "zidane-1998",
   "solskjaer-1999",
-  "hakimi-2022"
+  "hakimi-2022",
+  "mane-bambali"
  ],
  "made": [
-  "salah-nagrig",
   "ronaldo-2002"
  ],
- "posted": 2,
+ "posted": 3,
  "rejected": 4,
  "problems": [
   {
@@ -58,5 +58,5 @@
    "text": "Try 3 of 3 failed (15 Dec 10:05):\nD:\\Personal\\Projects\\Social Media\\Toons ammar\\.venv\\Scripts\\python.exe -m toon.engine hakimi-2022 failed: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"D:\\Personal\\Projects\\Social Media\\Toons ammar\\toon\\engine.py\", line 744, in <module>\n    make(sys.argv[1], [int("
   }
  ],
- "last_run": "2026-12-15T09:59:27+02:00"
+ "last_run": "2026-12-15T21:00:04+02:00"
 }
