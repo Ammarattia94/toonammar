@@ -6,7 +6,6 @@ brand:
 lineup:
   time: "18:00"
   start: 2026-12-13
-  skip_dates: ["2026-12-16"]
   legends:
     - {slug: pele-promise, name: "Pelé: a promise to his father"}
     - {slug: maradona-1986, name: "Diego Maradona: One Point"}
