@@ -6,10 +6,11 @@ brand:
 lineup:
   time: "18:00"
   start: 2026-12-13
+  skip_dates: ["2026-12-16"]
   legends:
     - {slug: pele-promise, name: "Pelé: a promise to his father"}
     - {slug: maradona-1986, name: "Diego Maradona: One Point"}
     - {slug: salah-nagrig, name: "Mohamed Salah: the boy from the bus"}
     - {slug: messi-life, name: "Lionel Messi — The Promise on a Napkin"}
-    - {slug: ronaldo-2002, name: "Ronaldo: Six Minutes Back"}
     - {slug: cristiano-life, name: "Cristiano Ronaldo - The Recording"}
+    - {slug: ronaldo-2002, name: "Ronaldo: Six Minutes Back"}
