@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:02:38+00:00",
+ "updated": "2026-12-16T04:33:43+00:00",
  "waiting_ok": [
   "trautmann-neck",
   "messi-napkin",
@@ -7,6 +7,7 @@
   "leicester-5000",
   "denmark-1992",
   "greece-2004",
+  "hakimi-2022",
   "egypt-1990",
   "modric-refugee",
   "mbappe-bondy",
@@ -28,8 +29,8 @@
   "baggio-1994",
   "zidane-1998",
   "solskjaer-1999",
-  "hakimi-2022",
-  "mane-bambali"
+  "mane-bambali",
+  "mane-road"
  ],
  "made": [
   "ronaldo-2002"
@@ -51,12 +52,7 @@
    "slug": "trautmann-neck",
    "stage": "1 - Waiting for your OK",
    "text": "Verified, but the story check fails:\nBoth skill reviews required in direction.json ([Errno 2] No such file or directory: 'D:\\\\Personal\\\\Projects\\\\Social Media\\\\Toons ammar\\\\Toon Stories\\\\1 - Waiting for your OK\\\\trautmann-neck\\\\direction.json')\n"
-  },
-  {
-   "slug": "hakimi-2022",
-   "stage": "2 - Approved, the PC makes it",
-   "text": "Try 3 of 3 failed (15 Dec 10:05):\nD:\\Personal\\Projects\\Social Media\\Toons ammar\\.venv\\Scripts\\python.exe -m toon.engine hakimi-2022 failed: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"D:\\Personal\\Projects\\Social Media\\Toons ammar\\toon\\engine.py\", line 744, in <module>\n    make(sys.argv[1], [int("
   }
  ],
- "last_run": "2026-12-15T21:00:04+02:00"
+ "last_run": "2026-12-16T03:00:04+02:00"
 }
