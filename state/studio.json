@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:24:03+00:00",
+ "updated": "2026-12-16T09:42:16+00:00",
  "waiting_ok": [
   "trautmann-neck",
   "istanbul-2005",
@@ -23,14 +23,13 @@
   "mahrez-sarcelles",
   "aguero-9320"
  ],
- "approved": [
-  "mane-road"
- ],
+ "approved": [],
  "made": [
-  "ronaldo-2002"
+  "ronaldo-2002",
+  "mane-road"
  ],
  "posted": 3,
  "rejected": 4,
  "problems": [],
- "last_run": "2026-12-16T11:24:03+02:00"
+ "last_run": "2026-12-16T11:42:16+02:00"
 }
