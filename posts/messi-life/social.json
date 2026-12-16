@@ -1,5 +1,9 @@
 {
   "video_sha256": "70c0a1493a17f73abc7a6d3d02336a61d9f7362bc34b2ef1f5f36b4ba2553a0d",
   "duration_ms": 115840,
-  "video_cover_timestamp_ms": 1470
+  "video_cover_timestamp_ms": 1470,
+  "tiktok_card": {
+    "sha256": "223a6138f9278fc69aacaa4f3ae38c37c5a15977d4e3197a3e48e5a178354ac7",
+    "art_sha256": "3bc9e6bc9b25d5fa530bfdc6472e3c728765a9d37f89668780f90a5c8fb51b43"
+  }
 }
