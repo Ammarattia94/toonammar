@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-16T04:33:43+00:00",
+ "updated": "2026-12-16T09:24:03+00:00",
  "waiting_ok": [
   "trautmann-neck",
-  "messi-napkin",
   "istanbul-2005",
   "leicester-5000",
   "denmark-1992",
@@ -22,14 +21,9 @@
   "milla-1990",
   "iniesta-2010",
   "mahrez-sarcelles",
-  "aguero-9320",
-  "cristiano-record"
+  "aguero-9320"
  ],
  "approved": [
-  "baggio-1994",
-  "zidane-1998",
-  "solskjaer-1999",
-  "mane-bambali",
   "mane-road"
  ],
  "made": [
@@ -37,22 +31,6 @@
  ],
  "posted": 3,
  "rejected": 4,
- "problems": [
-  {
-   "slug": "messi-napkin",
-   "stage": "1 - Waiting for your OK",
-   "text": "review 0/3: retry pending\nMissing actual rig and movement reviews: Missing production_reviews in direction.json. See AGENTS.md"
-  },
-  {
-   "slug": "messi-napkin",
-   "stage": "1 - Waiting for your OK",
-   "text": "Verified, but the story check fails:\nBoth skill reviews required in direction.json ([Errno 2] No such file or directory: 'D:\\\\Personal\\\\Projects\\\\Social Media\\\\Toons ammar\\\\Toon Stories\\\\1 - Waiting for your OK\\\\messi-napkin\\\\direction.json')\n"
-  },
-  {
-   "slug": "trautmann-neck",
-   "stage": "1 - Waiting for your OK",
-   "text": "Verified, but the story check fails:\nBoth skill reviews required in direction.json ([Errno 2] No such file or directory: 'D:\\\\Personal\\\\Projects\\\\Social Media\\\\Toons ammar\\\\Toon Stories\\\\1 - Waiting for your OK\\\\trautmann-neck\\\\direction.json')\n"
-  }
- ],
- "last_run": "2026-12-16T03:00:04+02:00"
+ "problems": [],
+ "last_run": "2026-12-16T11:24:03+02:00"
 }
