@@ -1,27 +1,11 @@
 {
- "updated": "2026-12-16T09:42:16+00:00",
+ "updated": "2026-12-16T09:55:27+00:00",
  "waiting_ok": [
-  "trautmann-neck",
-  "istanbul-2005",
-  "leicester-5000",
-  "denmark-1992",
-  "greece-2004",
-  "hakimi-2022",
-  "egypt-1990",
-  "modric-refugee",
-  "mbappe-bondy",
-  "drogba-peace",
-  "weah-ballon",
-  "eusebio-1966",
-  "puskas-wembley",
-  "yashin-spider",
-  "cruyff-turn",
-  "cafu-jardim-irene",
-  "socrates-doctor",
-  "milla-1990",
-  "iniesta-2010",
-  "mahrez-sarcelles",
-  "aguero-9320"
+  "wright-corridor",
+  "mabil-boots",
+  "diaz-shirt",
+  "williams-return-pass",
+  "lukaku-pancakes"
  ],
  "approved": [],
  "made": [
@@ -29,7 +13,7 @@
   "mane-road"
  ],
  "posted": 3,
- "rejected": 4,
+ "rejected": 8,
  "problems": [],
- "last_run": "2026-12-16T11:42:16+02:00"
+ "last_run": "2026-12-16T11:55:27+02:00"
 }
