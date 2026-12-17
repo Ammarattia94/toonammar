@@ -7,7 +7,7 @@ lineup:
   time: "18:00"
   start: 2026-12-13
   skip_dates: ["2026-12-18"]
-  research_holds: [ronaldo-2002, wright-corridor]
+  research_holds: []
   legends:
     - {slug: pele-promise, name: "Pelé: a promise to his father"}
     - {slug: maradona-1986, name: "Diego Maradona: One Point"}
@@ -15,3 +15,6 @@ lineup:
     - {slug: messi-life, name: "Lionel Messi — The Promise on a Napkin"}
     - {slug: cristiano-life, name: "Cristiano Ronaldo - The Recording"}
     - {slug: mane-road, name: "Sadio Mané | The Road Home"}
+    - {slug: ronaldo-2002, name: "Ronaldo - The Fear Behind the Haircut"}
+    - {slug: wright-corridor, name: "Ian Wright - The Boy Who Took Off His Hat"}
+    - {slug: mabil-boots, name: "Awer Mabil - The Thank-You That Came Back"}

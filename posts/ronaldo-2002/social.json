@@ -1,9 +1,9 @@
 {
-  "video_sha256": "bba1fb0f1058a3fbf6e4fc029469cb061ec316d3857641041df4e617545a4af5",
-  "duration_ms": 90100,
-  "video_cover_timestamp_ms": 79700,
+  "video_sha256": "653b1c9d2dff85da93fe93f2f915035a42e38c95372a08e6cca7b2ad3d4714e7",
+  "duration_ms": 67900,
+  "video_cover_timestamp_ms": 3167,
   "tiktok_card": {
-    "sha256": "f2bf22cde30f351ee42138f166ac0cfdb7d2907a69ffb28b6f799669d367ed27",
-    "art_sha256": "98156a79fc2d699aa75cb0acdcf61ebada6dc28b48b8bd38b41ffd2eb6815b99"
+    "sha256": "3047895a73111fe78a0a3fab59e6b6c5313ebce50a5a009773e78e33c98954a6",
+    "art_sha256": "f8f69ea81f6d8e188f8910902a3ed389e256b8a20a14ac4522e92fbc539cfb38"
   }
 }
