@@ -61,7 +61,11 @@
    "at": "2026-12-17T16:03:24+00:00",
    "media_id": "18152135113498556",
    "permalink": "https://www.instagram.com/reel/DhDj6Kug4IP/",
-   "youtube": "7afrCKa46T0"
+   "youtube": "7afrCKa46T0",
+   "yt_cover": false,
+   "yt_thumbnail_sent_at": "2026-12-17T16:03:35+00:00",
+   "yt_thumbnail_sha256": "6f8192f61fa3f97d7a89d0f6af9a591442fbc558a7903eb8acfc1e9e5cc84163",
+   "yt_thumbnail_id": "7afrCKa46T0"
   }
  ],
  "strategy24": {
