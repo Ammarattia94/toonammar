@@ -77,7 +77,11 @@
    "at": "2026-12-19T16:02:49+00:00",
    "media_id": "18120364535162266",
    "permalink": "https://www.instagram.com/reel/DhItdxaBXoA/",
-   "youtube": "Mc3Y0D4GFRQ"
+   "youtube": "Mc3Y0D4GFRQ",
+   "yt_cover": false,
+   "yt_thumbnail_sent_at": "2026-12-19T16:02:51+00:00",
+   "yt_thumbnail_sha256": "f6dcefb9d9ebac847101a5fd31cb4c449a4d03d2a2cf4176b7191da6a0f55136",
+   "yt_thumbnail_id": "Mc3Y0D4GFRQ"
   }
  ],
  "strategy24": {
