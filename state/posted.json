@@ -93,10 +93,11 @@
    "media_id": "17988885621137228",
    "permalink": "https://www.instagram.com/reel/DhLSNorBkSI/",
    "youtube": "XGaeIDXMbIE",
-   "yt_cover": false,
+   "yt_cover": true,
    "yt_thumbnail_sent_at": "2026-12-20T16:02:36+00:00",
    "yt_thumbnail_sha256": "f8f69ea81f6d8e188f8910902a3ed389e256b8a20a14ac4522e92fbc539cfb38",
-   "yt_thumbnail_id": "XGaeIDXMbIE"
+   "yt_thumbnail_id": "XGaeIDXMbIE",
+   "yt_grid_verified_at": "2026-12-20T19:00:26+00:00"
   }
  ],
  "strategy24": {
