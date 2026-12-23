@@ -137,7 +137,11 @@
    "at": "2026-12-23T17:43:50+00:00",
    "media_id": "18122048744021219",
    "permalink": "https://www.instagram.com/reel/DhTMNSDqdHc/",
-   "youtube": "2xdMXY-UVSE"
+   "youtube": "2xdMXY-UVSE",
+   "yt_cover": false,
+   "yt_thumbnail_sent_at": "2026-12-23T17:43:57+00:00",
+   "yt_thumbnail_sha256": "9d61e1b680d634bcdaf0e76c0a1242edcb39d2e90c329b5ac95f633faa82a2df",
+   "yt_thumbnail_id": "2xdMXY-UVSE"
   }
  ],
  "strategy24": {
