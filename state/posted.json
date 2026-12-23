@@ -141,7 +141,8 @@
    "yt_cover": false,
    "yt_thumbnail_sent_at": "2026-12-23T17:43:57+00:00",
    "yt_thumbnail_sha256": "9d61e1b680d634bcdaf0e76c0a1242edcb39d2e90c329b5ac95f633faa82a2df",
-   "yt_thumbnail_id": "2xdMXY-UVSE"
+   "yt_thumbnail_id": "2xdMXY-UVSE",
+   "yt_thumbnail_retry_at": "2026-12-23T17:54:53+00:00"
   }
  ],
  "strategy24": {
